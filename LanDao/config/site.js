@@ -1,0 +1,20 @@
+export const SITE_CONFIG = {
+  ten_nha_xe: "Nhà Xe Lan Đạo - Xe Ghép Liên Tỉnh",
+  sdt_1: "0981315613",
+  sdt_2: "0912059688",
+  zalo: "https://zalo.me/84912059688",
+  gmail: "landao899@gmail.com",
+  dia_chi: "Thái Bình - Hà Nội - Hưng Yên",
+  SHEET_ID: "1L9vz2Ey4hJQO_Dt6gHDocRzX4jXfPZyz_TQsTraqG4w",
+  SHEET_NAME_KHACH: "Khách Hàng",
+  SHEET_NAME_DANH_GIA: "Đánh Giá",
+  googleSheetURL: "https://script.google.com/macros/s/AKfycbz-xxx/exec",
+  tiktokPixel: "D9USOBRC77UDKVSV1M30",
+  facebookPixel: "37685062397809101",
+  googlePixel: "G-7E79W30YIFDOcLTAqwii54Ge5NHcPdHlMWSR14rVqrk",
+  googleVerification: "7E79W30YIFDOcLTAqwii54Ge5NHcPdHlMWSR14rVqrk",
+  gia_16_cho: 150000,
+  gia_7_cho: 250000,
+  gia_4_cho: 300000,
+  diem_1k: 1000
+};
